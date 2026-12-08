@@ -1,0 +1,5 @@
+agent-framework-core
+agent-framework-foundry
+azure-identity
+aiohttp
+python-dotenv

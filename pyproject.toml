@@ -1,0 +1,13 @@
+[project]
+name = "sql-teams"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "agent-framework>=1.26.0",
+    "azure-identity>=1.27.1",
+    "dotenv>=0.9.9",
+    "mssql-python>=1.19.0",
+    "sqlglot>=30.38.0",
+]
